@@ -1,5 +1,6 @@
-# Bienvenido a la wiki de Portiñas!!
-[](https://ibb.co/0hs2xN6)
+# Bienvenido a la wiki de Portiñas!! 
+<img src="https://www.linkpicture.com/q/iconcolor.png" data-canonical-src="https://www.linkpicture.com/q/iconcolor.png" width="200" height="200" />
+
 En esta pequeña wiki mostraremos de que trata el proyecto Portiñas y cuales son nuestros objetivos
 ## 1. Objetivos
 El objetivo principal de este trabajo es gestionar el control de acceso de un
