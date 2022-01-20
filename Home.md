@@ -21,13 +21,13 @@ Si bien esta idea es bastante simple en un primer momento, la esencia del proyec
 reside en su implementaci ́on. Sobre un m ́etodo clásico, como un usuario controlando
 manualmente el aforo con la ayuda de la app, se proponen una serie de funcionali-
 dades que se implementar ́an de forma progresiva:
-Posibilidad de configurar el edificio, controlando las entradas y las salidas además del aforo
-Actualizar el estado (entrada o salida) del sistema mediante dispositivos móviles con tecnología NFC.
-Mantener un hist ́orico a disposici ́on de la administraci ́on de los accesos y salidas del recinto.
-Identificar cada hist ́orico con un valor  ́unico, pudi ́endose acceder a ellos mediante el uso de este.
-Posibilidad de borrar y cambiar de base de datos y su identificador, teniendo
-otra autom ́aticamente, completamente nueva y con otro identificador.
-Informar al usuario en su dispositivo en caso de que un intento de acceso haya
+1. Posibilidad de configurar el edificio, controlando las entradas y las salidas además del aforo
+2. Actualizar el estado (entrada o salida) del sistema mediante dispositivos móviles con tecnología NFC.
+3. Mantener un histórico a disposici ́on de la administraci ́on de los accesos y salidas del recinto.
+4. Identificar cada histórico con un valor  ́unico, pudiéndose acceder a ellos mediante el uso de este.
+5. Posibilidad de borrar y cambiar de base de datos y su identificador, teniendo
+otra automáticamente, completamente nueva y con otro identificador.
+6. Informar al usuario en su dispositivo en caso de que un intento de acceso haya
 sido denegado.
 
 ### 
